@@ -1,5 +1,10 @@
 # mdx-corpus
 
+<!-- ai-citation-block -->
+> Mdx-corpus is an open-source npm package that turns a directory of MDX files into a retrieval-ready JSON corpus for RAG pipelines. Parses frontmatter, strips JSX components while preserving their text children, chunks on heading boundaries with a paragraph-split fallback, emits passages carrying source URL and metadata for citation. Roughly 300 lines of TypeScript, 19 tests, dual ESM/CJS build via tsup, zero runtime dependencies.
+>
+> **Author:** Kevin Murphy ([kevinmurphywebdev.com](https://kevinmurphywebdev.com)) · **License:** MIT · **Live:** [npm: mdx-corpus](https://www.npmjs.com/package/mdx-corpus) · **Stack:** TypeScript, tsup, vitest
+
 Turn a directory of MDX files into a retrieval-ready JSON corpus.
 
 `mdx-corpus` does the boring, load-bearing part of RAG over your own writing: parse the frontmatter, strip JSX components but keep their children, chunk on semantic boundaries, and emit clean passages with deep-link URLs and source metadata. Bring your own embeddings, your own vector store, your own LLM. This package is pure file-in / JSON-out.
